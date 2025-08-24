@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects - Lohith Reddy</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>My Projects</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>To-Do List</h2>
+      <input type="text" id="taskInput" placeholder="Add a new task..."/>
+      <button onclick="addTask()">Add Task</button>
+      <ul id="taskList"></ul>
+    </section>
+   
+    <section>
+      <h2>Product Listing</h2>
+      <select id="categoryFilter" onchange="filterProducts()">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+      </select>
+
+      <select id="sortOption" onchange="sortProducts()">
+        <option value="default">Sort By</option>
+        <option value="price-asc">Price Low to High</option>
+        <option value="price-desc">Price High to Low</option>
+      </select>
+
+      <div id="productContainer" class="product-grid"></div>
+
+      <div id="productContainer"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Lohith Reddy</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
